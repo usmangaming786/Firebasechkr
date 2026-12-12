@@ -15,7 +15,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, Con
 # ═══════════════════════════════════════════════════════════════
 # TELEGRAM BOT CONFIGURATION
 # ═══════════════════════════════════════════════════════════════
-TELEGRAM_TOKEN = "9185182087:AAG4Vyx9LdSUyWa5PweUwqM9Qsmq_p-aKEM"
+TELEGRAM_TOKEN = "9185182087:AAGiqn57vSItjrLvoW7F5P4DCl6EqcYTsTo"
 TG_GATEWAY = f"https://api.telegram.org/bot8394871693:AAEFsIaZSUjGHgFzIN8OFPyJzIwNtD3mtts"
 
 ADMIN_IDS = [8796659827]
